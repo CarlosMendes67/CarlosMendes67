@@ -49,3 +49,5 @@ Today I also build software. I use AI (Claude Code) to take a product from idea 
 
 Open to **IT Support**, **Help Desk** and **Technical Support** roles, and to **junior web development** roles, in Portugal or remote in the EU.
 Based in **Braga** · Portuguese (native), English (C1), Spanish.
+
+**→ [Connect on LinkedIn](https://www.linkedin.com/in/carlos-mendes67)**
