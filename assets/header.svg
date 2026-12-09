@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Carlos Mendes — IT Support, Help Desk and AI-assisted web development. Braga, Portugal.">
+  <defs>
+    <pattern id="juntas" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="#2C3136" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#111315" stop-opacity="1"/>
+      <stop offset=".55" stop-color="#111315" stop-opacity=".92"/>
+      <stop offset="1" stop-color="#111315" stop-opacity=".35"/>
+    </linearGradient>
+    <pattern id="riscas" width="28" height="28" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="14" height="28" fill="#EA580C"/>
+      <rect x="14" width="14" height="28" fill="#1B1F23"/>
+    </pattern>
+    <clipPath id="cantos"><rect width="1200" height="340" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#cantos)">
+    <rect width="1200" height="340" fill="#111315"/>
+    <rect width="1200" height="340" fill="url(#juntas)"/>
+    <rect width="1200" height="340" fill="url(#fade)"/>
+    <!-- fita de sinalização -->
+    <rect x="0" y="316" width="1200" height="24" fill="url(#riscas)"/>
+    <!-- marcador -->
+    <rect x="64" y="70" width="10" height="150" fill="#EA580C"/>
+    <text x="100" y="92" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="4" fill="#A3AAB1">BRAGA · PORTUGAL</text>
+    <text x="98" y="168" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="72" font-weight="800" letter-spacing="-1" fill="#EEF0F1">Carlos Mendes</text>
+    <text x="100" y="214" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="500" fill="#EEF0F1">IT Support <tspan fill="#EA580C">/</tspan> Help Desk <tspan fill="#EA580C">/</tspan> AI-assisted web development</text>
+    <text x="100" y="262" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#A3AAB1">I fix what breaks for people, and I build the tools they need.</text>
+    <!-- ficha técnica -->
+    <g font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="15">
+      <rect x="846" y="64" width="290" height="196" rx="10" fill="#1A1D20" stroke="#2C3136"/>
+      <text x="870" y="98" fill="#6B737C">// status</text>
+      <text x="870" y="132" fill="#EEF0F1">support   <tspan fill="#4ADE80">● PT · EN</tspan></text>
+      <text x="870" y="162" fill="#EEF0F1">hardware  <tspan fill="#4ADE80">● Apple · PC · net</tspan></text>
+      <text x="870" y="192" fill="#EEF0F1">building  <tspan fill="#EA580C">● 3 projects</tspan></text>
+      <text x="870" y="222" fill="#EEF0F1">open to   <tspan fill="#FCD68A">● work</tspan></text>
+    </g>
+  </g>
+</svg>

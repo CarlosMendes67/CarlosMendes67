@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="250" viewBox="0 0 580 250" role="img" aria-label="IMPERIUM: Business management for construction companies: jobs, quotes, costs and margin per job.">
+  <rect x=".5" y=".5" width="579" height="249" rx="14" fill="#1A1D20" stroke="#2C3136"/>
+  <rect x="0" y="24" width="6" height="64" fill="#FBBF24"/>
+  <text x="32" y="50" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="14" fill="#FBBF24">02</text>
+  <text x="62" y="50" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#6B737C">AI web app · 2026</text>
+  <rect x="376.79999999999995" y="30" width="171.20000000000002" height="28" rx="14" fill="none" stroke="#FBBF24"/>
+  <text x="462.4" y="49" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="12" font-weight="600" fill="#FBBF24">MVP IN DEVELOPMENT</text>
+  <text x="32" y="98" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="800" fill="#EEF0F1">IMPERIUM</text>
+  <text font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#A3AAB1"><tspan x="32" y="134">Business management for construction companies:</tspan><tspan x="32" y="158">jobs, quotes, costs and margin per job.</tspan></text>
+  <line x1="32" y1="190" x2="548" y2="190" stroke="#2C3136" stroke-dasharray="4 4"/>
+  <text x="32" y="222" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="14" fill="#EEF0F1">Next.js · PostgreSQL RLS · pgTAP · Claude</text>
+  <text x="548" y="222" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#FBBF24">→</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="250" viewBox="0 0 580 250" role="img" aria-label="Assistente de Orçamentos: AI quote assistant for trades: notes and photos in, a PDF quote with your own prices out.">
+  <rect x=".5" y=".5" width="579" height="249" rx="14" fill="#1A1D20" stroke="#2C3136"/>
+  <rect x="0" y="24" width="6" height="64" fill="#EA580C"/>
+  <text x="32" y="50" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="14" fill="#EA580C">01</text>
+  <text x="62" y="50" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#6B737C">AI web app · 2026</text>
+  <rect x="427.2" y="30" width="120.80000000000001" height="28" rx="14" fill="none" stroke="#EA580C"/>
+  <text x="487.6" y="49" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="12" font-weight="600" fill="#EA580C">TEST VERSION</text>
+  <text x="32" y="98" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="800" fill="#EEF0F1">Assistente de Orçamentos</text>
+  <text font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#A3AAB1"><tspan x="32" y="134">AI quote assistant for trades: notes and photos in,</tspan><tspan x="32" y="158">a PDF quote with your own prices out.</tspan></text>
+  <line x1="32" y1="190" x2="548" y2="190" stroke="#2C3136" stroke-dasharray="4 4"/>
+  <text x="32" y="222" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="14" fill="#EEF0F1">Next.js · Supabase · Anthropic API · Vercel EU</text>
+  <text x="548" y="222" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#EA580C">→</text>
+</svg>
