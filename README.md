@@ -15,6 +15,7 @@ Today I also build software. I use AI (Claude Code) to take a product from idea 
 <p>
   <a href="https://github.com/CarlosMendes67/site-ines-alves"><img src="assets/card-ines.svg" alt="Site Inês Alves — beauty business website with online booking" width="49%"/></a>
 </p>
+<p><sub>Site Inês Alves is live: <a href="https://www.inesalves.pt">www.inesalves.pt</a></sub></p>
 
 <br/>
 
@@ -34,7 +35,7 @@ Today I also build software. I use AI (Claude Code) to take a product from idea 
 
 ```
 2026 ─┬─ Building IMPERIUM and Assistente de Orçamentos (personal projects)
-      └─ Site Inês Alves (website with online booking)
+      └─ Site Inês Alves, live at inesalves.pt (website with online booking)
 2023 ─── Website creation and management · ALTCOM (WordPress)
 2019 ─── Customer service PT/EN · Webhelp, Europcar account
 2018 ─── Technical support · Randstad for Vodafone, Braga

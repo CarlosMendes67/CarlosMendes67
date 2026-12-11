@@ -2,9 +2,9 @@
   <rect x=".5" y=".5" width="579" height="249" rx="14" fill="#1A1D20" stroke="#2C3136"/>
   <rect x="0" y="24" width="6" height="64" fill="#F0A3B4"/>
   <text x="32" y="50" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="14" fill="#F0A3B4">03</text>
-  <text x="62" y="50" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#6B737C">Client website · 2026</text>
+  <text x="62" y="50" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#6B737C">Client website · 2026 · inesalves.pt</text>
   <rect x="444" y="30" width="104" height="28" rx="14" fill="none" stroke="#F0A3B4"/>
-  <text x="496" y="49" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="12" font-weight="600" fill="#F0A3B4">GOING LIVE</text>
+  <text x="496" y="49" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="12" font-weight="600" fill="#F0A3B4">LIVE</text>
   <text x="32" y="98" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="800" fill="#EEF0F1">Site Inês Alves</text>
   <text font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#A3AAB1"><tspan x="32" y="134">Beauty business website with online booking</tspan><tspan x="32" y="158">straight into Google Calendar.</tspan></text>
   <line x1="32" y1="190" x2="548" y2="190" stroke="#2C3136" stroke-dasharray="4 4"/>
