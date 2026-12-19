@@ -9,11 +9,11 @@ Today I also build software. I use AI (Claude Code) to take a product from idea 
 ### Selected work
 
 <p>
-  <a href="https://github.com/CarlosMendes67/assistente-orcamentos"><img src="assets/card-assistente.svg" alt="Assistente de Orçamentos — AI quote assistant for trades" width="49%"/></a>
-  <a href="https://github.com/CarlosMendes67/imperium"><img src="assets/card-imperium.svg" alt="IMPERIUM — business management for construction companies" width="49%"/></a>
+  <a href="https://carlosmendes67.github.io/assistente-orcamentos/"><img src="assets/card-assistente.svg" alt="Assistente de Orçamentos — AI quote assistant for trades" width="49%"/></a>
+  <a href="https://carlosmendes67.github.io/site-imperium/"><img src="assets/card-imperium.svg" alt="IMPERIUM — business management for construction companies" width="49%"/></a>
 </p>
 <p>
-  <a href="https://github.com/CarlosMendes67/site-ines-alves"><img src="assets/card-ines.svg" alt="Site Inês Alves — beauty business website with online booking" width="49%"/></a>
+  <a href="https://www.inesalves.pt"><img src="assets/card-ines.svg" alt="Site Inês Alves — beauty business website with online booking" width="49%"/></a>
 </p>
 <p><sub>Site Inês Alves is live: <a href="https://www.inesalves.pt">www.inesalves.pt</a></sub></p>
 
