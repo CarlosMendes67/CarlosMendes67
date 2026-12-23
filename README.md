@@ -14,6 +14,7 @@ Today I also build software. I use AI (Claude Code) to take a product from idea 
 </p>
 <p>
   <a href="https://www.inesalves.pt"><img src="assets/card-ines.svg" alt="Site Inês Alves — beauty business website with online booking" width="49%"/></a>
+  <img src="assets/card-fitapp.svg" alt="FitApp — fitness app for Android and iOS, in development" width="49%"/>
 </p>
 <p><sub>Site Inês Alves is live: <a href="https://www.inesalves.pt">www.inesalves.pt</a></sub></p>
 
@@ -23,9 +24,9 @@ Today I also build software. I use AI (Claude Code) to take a product from idea 
 
 | Support | Build | AI |
 |:--|:--|:--|
-| Help desk and N1 troubleshooting | Next.js, React, TypeScript | Claude Code as a daily dev partner |
+| Help desk and N1 troubleshooting | Next.js, React, React Native (Expo), TypeScript | Claude Code as a daily dev partner |
 | Hardware, Windows, Apple repair | Supabase / PostgreSQL with RLS | Anthropic API inside real products |
-| LAN, Wi-Fi, routers, servers | Vitest and pgTAP tests | ChatGPT, Gemini for research |
+| LAN, Wi-Fi, routers, servers | Vitest, Jest and pgTAP tests | ChatGPT, Gemini for research |
 | CRM tools and service KPIs | Vercel, Cloudflare, GitHub Pages | Obsidian for knowledge management |
 | Customer service in PT and EN | WordPress and Elementor | Automating repetitive work |
 
@@ -34,7 +35,7 @@ Today I also build software. I use AI (Claude Code) to take a product from idea 
 ### Path so far
 
 ```
-2026 ─┬─ Building IMPERIUM and Assistente de Orçamentos (personal projects)
+2026 ─┬─ Building FitApp, IMPERIUM and Assistente de Orçamentos (personal projects)
       └─ Site Inês Alves, live at inesalves.pt (website with online booking)
 2023 ─── Website creation and management · ALTCOM (WordPress)
 2019 ─── Customer service PT/EN · Webhelp, Europcar account
