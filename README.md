@@ -8,6 +8,8 @@ Today I also build software. I use AI (Claude Code) to take a product from idea 
 
 ### Selected work
 
+**[Try the four projects on one page →](https://carlosmendes67.github.io/en/)**
+
 <p>
   <a href="https://carlosmendes67.github.io/assistente-orcamentos/"><img src="assets/card-assistente.svg" alt="Assistente de Orçamentos — AI quote assistant for trades" width="49%"/></a>
   <a href="https://carlosmendes67.github.io/site-imperium/"><img src="assets/card-imperium.svg" alt="IMPERIUM — business management for construction companies" width="49%"/></a>
