@@ -8,7 +8,7 @@ Today I also build software. I use AI (Claude Code) to take a product from idea 
 
 ### Selected work
 
-**[Try the four projects on one page →](https://carlosmendes67.github.io/en/)**
+**[Try the first four on one page →](https://carlosmendes67.github.io/en/)**
 
 <p>
   <a href="https://carlosmendes67.github.io/assistente-orcamentos/"><img src="assets/card-assistente.svg" alt="Assistente de Orçamentos — AI quote assistant for trades" width="49%"/></a>
@@ -17,6 +17,9 @@ Today I also build software. I use AI (Claude Code) to take a product from idea 
 <p>
   <a href="https://www.inesalves.pt"><img src="assets/card-ines.svg" alt="Site Inês Alves — beauty business website with online booking" width="49%"/></a>
   <a href="https://carlosmendes67.github.io/site-fitapp/"><img src="assets/card-fitapp.svg" alt="FitApp — fitness app for Android and iOS, in development" width="49%"/></a>
+</p>
+<p>
+  <a href="https://carlosmendes67.github.io/casa-ticao/"><img src="assets/card-casa-ticao.svg" alt="Casa Tição, demo restaurant website with a bill and a floor plan" width="49%"/></a>
 </p>
 <p><sub>Site Inês Alves is live: <a href="https://www.inesalves.pt">www.inesalves.pt</a></sub></p>
 
