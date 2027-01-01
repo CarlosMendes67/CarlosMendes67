@@ -8,17 +8,14 @@ Today I also build software. I use AI (Claude Code) to take a product from idea 
 
 ### Selected work
 
-**[Try the first four on one page →](https://carlosmendes67.github.io/en/)**
+**[Try the first three on one page →](https://carlosmendes67.github.io/en/)**
 
 <p>
-  <a href="https://carlosmendes67.github.io/assistente-orcamentos/"><img src="assets/card-assistente.svg" alt="Assistente de Orçamentos — AI quote assistant for trades" width="49%"/></a>
   <a href="https://carlosmendes67.github.io/site-imperium/"><img src="assets/card-imperium.svg" alt="IMPERIUM — business management for construction companies" width="49%"/></a>
-</p>
-<p>
   <a href="https://www.inesalves.pt"><img src="assets/card-ines.svg" alt="Site Inês Alves — beauty business website with online booking" width="49%"/></a>
-  <a href="https://carlosmendes67.github.io/site-fitapp/"><img src="assets/card-fitapp.svg" alt="FitApp — fitness app for Android and iPhone, free test version" width="49%"/></a>
 </p>
 <p>
+  <a href="https://carlosmendes67.github.io/site-fitapp/"><img src="assets/card-fitapp.svg" alt="FitApp — fitness app for Android and iPhone, free test version" width="49%"/></a>
   <a href="https://carlosmendes67.github.io/casa-ticao/"><img src="assets/card-casa-ticao.svg" alt="Casa Tição, demo restaurant website with a bill and a floor plan" width="49%"/></a>
 </p>
 <p><sub>Site Inês Alves is live: <a href="https://www.inesalves.pt">www.inesalves.pt</a></sub></p>
@@ -40,7 +37,7 @@ Today I also build software. I use AI (Claude Code) to take a product from idea 
 ### Path so far
 
 ```
-2026 ─┬─ Building FitApp, IMPERIUM and Assistente de Orçamentos (personal projects)
+2026 ─┬─ Building FitApp and IMPERIUM (personal projects)
       └─ Site Inês Alves, live at inesalves.pt (website with online booking)
 2023 ─── Website creation and management · ALTCOM (WordPress)
 2019 ─── Customer service PT/EN · Webhelp, Europcar account
